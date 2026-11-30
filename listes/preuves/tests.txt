@@ -1,0 +1,47 @@
+test_indices_et_tranches (test_listes.TestCours.test_indices_et_tranches)
+Indice negatif, tranches et IndexError, comme a l'ecran. ... ok
+test_remove_ne_retire_que_la_premiere_occurrence (test_listes.TestCours.test_remove_ne_retire_que_la_premiere_occurrence)
+remove(15) ne retire que le premier 15. ... ok
+test_egal_aux_fonctions_integrees (test_listes.TestEx1Statistiques.test_egal_aux_fonctions_integrees)
+Sur 200 listes au hasard, le resultat est celui de sum(), max() et index(). ... ok
+test_liste_vide_refusee (test_listes.TestEx1Statistiques.test_liste_vide_refusee)
+Une liste vide n'a pas de moyenne : ValueError. ... ok
+test_somme_moyenne_max_et_position (test_listes.TestEx1Statistiques.test_somme_moyenne_max_et_position)
+Somme 70, moyenne 11,67, max 15 a la position 2 (le premier des deux 15). ... ok
+test_occurrences_et_doublons (test_listes.TestEx2Doublons.test_occurrences_et_doublons)
+Les reponses du QCM : A trois fois, et les doublons retires dans l'ordre d'apparition. ... ok
+test_inverser (test_listes.TestEx3TrierInverser.test_inverser)
+La boucle donne le meme resultat que la tranche [::-1], sans modifier la liste. ... ok
+test_sort_renvoie_none (test_listes.TestEx3TrierInverser.test_sort_renvoie_none)
+sort() trie la liste sur place et renvoie None ; sorted() renvoie une nouvelle liste. ... ok
+test_comprehension_egale_boucle (test_listes.TestEx4Comprehension.test_comprehension_egale_boucle)
+Les carres des pairs de 1 a 10 : 4, 16, 36, 64, 100, par la boucle comme en une ligne. ... ok
+test_deux_listes_de_100_000 (test_listes.TestEx5Fusion.test_deux_listes_de_100_000)
+Pairs et impairs jusqu'a 200 000 : 199 999 comparaisons. ... ok
+test_egal_a_sorted_et_au_plus_n_comparaisons (test_listes.TestEx5Fusion.test_egal_a_sorted_et_au_plus_n_comparaisons)
+Sur des listes au hasard (vides comprises) : meme resultat que sorted(a + b), ... ok
+test_exemple_de_la_video (test_listes.TestEx5Fusion.test_exemple_de_la_video)
+[3, 8, 12, 20] et [5, 6, 15] : 7 elements tries en 6 comparaisons. ... ok
+test_la_correction (test_listes.TestEx6SupprimerPendantLeParcours.test_la_correction)
+La comprehension garde seulement les notes de 10 et plus. ... ok
+test_le_piege_oublie_le_9 (test_listes.TestEx6SupprimerPendantLeParcours.test_le_piege_oublie_le_9)
+La boucle avec remove() garde le 9, qui suivait le 8 retire. ... ok
+test_le_piege_tombe_juste_par_hasard (test_listes.TestEx6SupprimerPendantLeParcours.test_le_piege_tombe_juste_par_hasard)
+Sans deux notes sous 10 qui se suivent, la version fausse donne la bonne reponse. ... ok
+test_parcourir_une_copie (test_listes.TestEx6SupprimerPendantLeParcours.test_parcourir_une_copie)
+En parcourant la copie notes[:], aucune note n'est sautee. ... ok
+test_alias_copie_superficielle_et_profonde (test_listes.TestEx7Copies.test_alias_copie_superficielle_et_profonde)
+L'alias et la copie superficielle partagent les listes interieures, la copie profonde non. ... ok
+test_grille_piege_et_corrigee (test_listes.TestEx7Copies.test_grille_piege_et_corrigee)
+[[0] * 3] * 3 : une case modifiee, trois lignes changent ; la comprehension corrige. ... ok
+test_classement_par_note_puis_par_nom (test_listes.TestEx8DictionnairesEtTuples.test_classement_par_note_puis_par_nom)
+Note decroissante, et a egalite (14) l'ordre alphabetique : Lina avant Sami. ... ok
+test_compter_mots (test_listes.TestEx8DictionnairesEtTuples.test_compter_mots)
+« le » apparait 4 fois, la ponctuation et les majuscules sont ignorees. ... ok
+test_un_tuple_ne_se_modifie_pas (test_listes.TestEx8DictionnairesEtTuples.test_un_tuple_ne_se_modifie_pas)
+Affecter une case d'un tuple leve TypeError. ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.082s
+
+OK

@@ -1,0 +1,63 @@
+Python 3.15.1
+
+--- Accroche : une case modifiee
+[[0] * 3] * 3, puis g[0][0] = 1 -> [[1, 0, 0], [1, 0, 0], [1, 0, 0]]
+
+--- Le cours : indices et tranches
+notes = [12, 8, 15, 9, 15, 11]
+notes[0] = 12   notes[-1] = 11   len(notes) = 6
+notes[1:4] = [8, 15, 9]   notes[:2] = [12, 8]   notes[::2] = [12, 15, 15]
+notes[6] -> IndexError: list index out of range
+append(17) -> [12, 8, 15, 9, 15, 11, 17]
+insert(0, 10) -> [10, 12, 8, 15, 9, 15, 11, 17]
+pop() renvoie 17 -> [10, 12, 8, 15, 9, 15, 11]
+remove(15) -> [10, 12, 8, 9, 15, 11]   (seul le premier 15 part)
+9 in notes -> True   20 in notes -> False
+
+--- Ex 1 : somme, moyenne, maximum et sa position, sans sum() ni max()
+somme = 70   moyenne = 11.67   max = 15 en position 2
+verification : sum = 70   max = 15   index = 2
+avec >= au lieu de > : position 4
+
+--- Ex 2 : occurrences et doublons
+reponses = ['B', 'A', 'C', 'A', 'B', 'A', 'D']
+compter_occurrences -> {'B': 2, 'A': 3, 'C': 1, 'D': 1}
+reponses.count('A') = 3
+sans_doublons -> ['B', 'A', 'C', 'D']
+list(dict.fromkeys(reponses)) -> ['B', 'A', 'C', 'D']
+
+--- Ex 3 : trier et inverser
+resultat = t.sort() -> resultat = None   t = [8, 9, 11, 12, 15, 15]
+sorted(notes) -> [8, 9, 11, 12, 15, 15]   notes = [12, 8, 15, 9, 15, 11]
+sorted(notes, reverse=True) -> [15, 15, 12, 11, 9, 8]
+notes[::-1] -> [11, 15, 9, 15, 8, 12]   inverser(notes) -> [11, 15, 9, 15, 8, 12]
+
+--- Ex 4 : listes en comprehension
+nombres = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+boucle        -> [4, 16, 36, 64, 100]
+comprehension -> [4, 16, 36, 64, 100]
+[n * 2 for n in range(5)] -> [0, 2, 4, 6, 8]
+
+--- Ex 5 : fusionner deux listes triees
+fusionner([3, 8, 12, 20], [5, 6, 15]) -> [3, 5, 6, 8, 12, 15, 20]   6 comparaisons
+2 listes de 100 000 : 200000 elements, 199999 comparaisons, identique a sorted(a + b) : True
+
+--- Ex 6 : supprimer pendant le parcours
+piege    : [9, 12, 15]
+corrige  : [12, 15]
+copie    : [12, 15]
+piege sur [8, 12, 5, 15] : [12, 15]   (juste par hasard)
+
+--- Ex 7 : copies et listes de listes
+autre = notes ; autre.append(20) -> notes = [12, 8, 15, 20]   autre is notes : True
+copie = notes.copy() ; copie.append(5) -> notes = [12, 8, 15, 20]   copie = [12, 8, 15, 20, 5]
+copie superficielle, puis [0].append(20) -> classes = [[12, 8, 20], [15, 9]]
+copie profonde, puis [1].append(11) -> classes = [[12, 8, 20], [15, 9]]   profonde = [[12, 8], [15, 9, 11]]
+piege   : [[1, 0, 0], [1, 0, 0], [1, 0, 0]]   g[0] is g[1] : True
+corrige : [[1, 0, 0], [0, 0, 0], [0, 0, 0]]   g[0] is g[1] : False
+
+--- Ex 8 : dictionnaires et tuples
+compter_mots -> {'le': 4, 'chat': 2, 'voit': 2, 'chien': 2, 'et': 1}
+classement -> [('Hugo', 17), ('Lina', 14), ('Sami', 14), ('Emma', 9)]
+nom, note = eleves[1] -> nom = Hugo   note = 17
+eleves[0][1] = 15 -> TypeError: 'tuple' object does not support item assignment
