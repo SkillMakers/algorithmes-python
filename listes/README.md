@@ -1,6 +1,6 @@
 # Listes en Python : exercices corrigés
 
-Vidéo : (bientôt) (playlist [Python](https://www.youtube.com/playlist?list=PLe6-9MbhEih4iKO3s9BT_tp4VyfGJvDiB))
+Vidéo : https://youtu.be/zZxtIjURoF4 (playlist [Python](https://www.youtube.com/playlist?list=PLe6-9MbhEih4iKO3s9BT_tp4VyfGJvDiB))
 
 Huit exercices corrigés sur les listes, du plus simple au sujet d'examen, avec les dictionnaires et les tuples.
 Chaque réponse de la vidéo est calculée par le programme (`preuves/demo.txt`) et vérifiée par 21 tests.
