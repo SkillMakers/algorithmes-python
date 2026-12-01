@@ -11,3 +11,4 @@ Python pur, sans aucune bibliothèque à installer. Tout est exécuté, et les s
 | [`complexite/`](complexite/) | [Complexité algorithmique : cours et exercices corrigés (grand O)](https://youtu.be/7tY4PK9ceSc) |
 | [`recursivite/`](recursivite/) | [Récursivité en Python : cours et exercices corrigés](https://youtu.be/H3YqGaEbOZw) |
 | [`listes/`](listes/) | [Listes en Python : exercices corrigés](https://youtu.be/zZxtIjURoF4) |
+| [`programmation-lineaire/`](programmation-lineaire/) | [Méthode du simplexe : exercices corrigés (programmation linéaire)](https://youtu.be/Pf7HaO950jw) |

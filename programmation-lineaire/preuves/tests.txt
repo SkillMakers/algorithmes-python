@@ -1,0 +1,86 @@
+test_accord_avec_scipy (test_simplexe.TestAccord.test_accord_avec_scipy)
+Meme valeur que scipy.optimize.linprog (si scipy est installe). ... skipped 'scipy absent'
+test_simplexe_et_methode_graphique_d_accord (test_simplexe.TestAccord.test_simplexe_et_methode_graphique_d_accord)
+Sur 300 problemes tires au hasard, le simplexe trouve la meme valeur que les sommets. ... ok
+test_sommets_sans_contrainte (test_simplexe.TestAccord.test_sommets_sans_contrainte)
+Sans contrainte, le seul sommet est l'origine. ... ok
+test_infinite_de_solutions (test_simplexe.TestMethodeGraphique.test_infinite_de_solutions)
+Objectif parallele a la contrainte de montage : deux sommets optimaux, toute l'arete entre eux. ... ok
+test_minimisation (test_simplexe.TestMethodeGraphique.test_minimisation)
+Le melange le moins cher : 3 kg et 1 kg, 9 EUR, dans une region non bornee. ... ok
+test_non_borne_et_impossible (test_simplexe.TestMethodeGraphique.test_non_borne_et_impossible)
+Une region ouverte vers le haut, puis une region vide. ... ok
+test_que_des_tables_rapporte_moins (test_simplexe.TestMethodeGraphique.test_que_des_tables_rapporte_moins)
+Six tables au plus, 240 EUR, contre 280 EUR pour le bon melange. ... ok
+test_region_non_bornee_mais_minimum_fini (test_simplexe.TestMethodeGraphique.test_region_non_bornee_mais_minimum_fini)
+Minimiser sur une region ouverte n'est pas un probleme non borne. ... ok
+test_sommets_de_l_atelier (test_simplexe.TestMethodeGraphique.test_sommets_de_l_atelier)
+Les cinq sommets de la region admissible et leur profit. ... ok
+test_cas_particuliers (test_simplexe.TestSimplexe.test_cas_particuliers)
+Coefficient nul hors base = infinite de solutions ; colonne sans positif = non borne. ... ok
+test_decimaux_et_egalite (test_simplexe.TestSimplexe.test_decimaux_et_egalite)
+Des coefficients decimaux donnent les sommets exacts ; une egalite est respectee. ... ok
+test_dual_de_la_minimisation (test_simplexe.TestSimplexe.test_dual_de_la_minimisation)
+Le dual vaut 9, et ses prix fictifs sont la solution 3 et 1. ... ok
+test_entrees_invalides_refusees (test_simplexe.TestSimplexe.test_entrees_invalides_refusees)
+Noms en double ou en nombre faux, lignes de mauvaise longueur, sens inconnu, couts negatifs. ... ok
+test_le_simplexe_suit_les_sommets (test_simplexe.TestSimplexe.test_le_simplexe_suit_les_sommets)
+Chaque tableau est un sommet : (0, 0), puis (6, 0), puis (4, 4). ... ok
+test_pas_de_boucle_sur_l_exemple_de_beale (test_simplexe.TestSimplexe.test_pas_de_boucle_sur_l_exemple_de_beale)
+L'exemple de Beale fait tourner la regle de Dantzig en rond ; le passage a Bland l'arrete. ... ok
+test_prix_fictif_verifie_en_ajoutant_une_unite (test_simplexe.TestSimplexe.test_prix_fictif_verifie_en_ajoutant_une_unite)
+Une heure de montage en plus : +20 ; de peinture : +10 ; une planche : +0. ... ok
+test_second_membre_negatif_refuse (test_simplexe.TestSimplexe.test_second_membre_negatif_refuse)
+b < 0 : l'origine n'est pas admissible, le simplexe simple ne s'applique pas. ... ok
+test_solution_ecarts_et_prix_fictifs (test_simplexe.TestSimplexe.test_solution_ecarts_et_prix_fictifs)
+x = y = 4, 280 EUR ; 3 planches de reste ; prix fictifs 20, 10 et 0. ... ok
+test_trois_tableaux_et_leurs_pivots (test_simplexe.TestSimplexe.test_trois_tableaux_et_leurs_pivots)
+Entre x (sort e2, pivot 2), puis y (sort e1, pivot 1/2), puis optimal. ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.217s
+
+OK (skipped=1)
+test_accord_avec_scipy (test_simplexe.TestAccord.test_accord_avec_scipy)
+Meme valeur que scipy.optimize.linprog (si scipy est installe). ... ok
+test_simplexe_et_methode_graphique_d_accord (test_simplexe.TestAccord.test_simplexe_et_methode_graphique_d_accord)
+Sur 300 problemes tires au hasard, le simplexe trouve la meme valeur que les sommets. ... ok
+test_sommets_sans_contrainte (test_simplexe.TestAccord.test_sommets_sans_contrainte)
+Sans contrainte, le seul sommet est l'origine. ... ok
+test_infinite_de_solutions (test_simplexe.TestMethodeGraphique.test_infinite_de_solutions)
+Objectif parallele a la contrainte de montage : deux sommets optimaux, toute l'arete entre eux. ... ok
+test_minimisation (test_simplexe.TestMethodeGraphique.test_minimisation)
+Le melange le moins cher : 3 kg et 1 kg, 9 EUR, dans une region non bornee. ... ok
+test_non_borne_et_impossible (test_simplexe.TestMethodeGraphique.test_non_borne_et_impossible)
+Une region ouverte vers le haut, puis une region vide. ... ok
+test_que_des_tables_rapporte_moins (test_simplexe.TestMethodeGraphique.test_que_des_tables_rapporte_moins)
+Six tables au plus, 240 EUR, contre 280 EUR pour le bon melange. ... ok
+test_region_non_bornee_mais_minimum_fini (test_simplexe.TestMethodeGraphique.test_region_non_bornee_mais_minimum_fini)
+Minimiser sur une region ouverte n'est pas un probleme non borne. ... ok
+test_sommets_de_l_atelier (test_simplexe.TestMethodeGraphique.test_sommets_de_l_atelier)
+Les cinq sommets de la region admissible et leur profit. ... ok
+test_cas_particuliers (test_simplexe.TestSimplexe.test_cas_particuliers)
+Coefficient nul hors base = infinite de solutions ; colonne sans positif = non borne. ... ok
+test_decimaux_et_egalite (test_simplexe.TestSimplexe.test_decimaux_et_egalite)
+Des coefficients decimaux donnent les sommets exacts ; une egalite est respectee. ... ok
+test_dual_de_la_minimisation (test_simplexe.TestSimplexe.test_dual_de_la_minimisation)
+Le dual vaut 9, et ses prix fictifs sont la solution 3 et 1. ... ok
+test_entrees_invalides_refusees (test_simplexe.TestSimplexe.test_entrees_invalides_refusees)
+Noms en double ou en nombre faux, lignes de mauvaise longueur, sens inconnu, couts negatifs. ... ok
+test_le_simplexe_suit_les_sommets (test_simplexe.TestSimplexe.test_le_simplexe_suit_les_sommets)
+Chaque tableau est un sommet : (0, 0), puis (6, 0), puis (4, 4). ... ok
+test_pas_de_boucle_sur_l_exemple_de_beale (test_simplexe.TestSimplexe.test_pas_de_boucle_sur_l_exemple_de_beale)
+L'exemple de Beale fait tourner la regle de Dantzig en rond ; le passage a Bland l'arrete. ... ok
+test_prix_fictif_verifie_en_ajoutant_une_unite (test_simplexe.TestSimplexe.test_prix_fictif_verifie_en_ajoutant_une_unite)
+Une heure de montage en plus : +20 ; de peinture : +10 ; une planche : +0. ... ok
+test_second_membre_negatif_refuse (test_simplexe.TestSimplexe.test_second_membre_negatif_refuse)
+b < 0 : l'origine n'est pas admissible, le simplexe simple ne s'applique pas. ... ok
+test_solution_ecarts_et_prix_fictifs (test_simplexe.TestSimplexe.test_solution_ecarts_et_prix_fictifs)
+x = y = 4, 280 EUR ; 3 planches de reste ; prix fictifs 20, 10 et 0. ... ok
+test_trois_tableaux_et_leurs_pivots (test_simplexe.TestSimplexe.test_trois_tableaux_et_leurs_pivots)
+Entre x (sort e2, pivot 2), puis y (sort e1, pivot 1/2), puis optimal. ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 1.819s
+
+OK
