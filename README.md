@@ -12,4 +12,4 @@ Python pur, sans aucune bibliothèque à installer. Tout est exécuté, et les s
 | [`recursivite/`](recursivite/) | [Récursivité en Python : cours et exercices corrigés](https://youtu.be/H3YqGaEbOZw) |
 | [`listes/`](listes/) | [Listes en Python : exercices corrigés](https://youtu.be/zZxtIjURoF4) |
 | [`programmation-lineaire/`](programmation-lineaire/) | [Méthode du simplexe : exercices corrigés (programmation linéaire)](https://youtu.be/Pf7HaO950jw) |
-| [`algorithmique/`](algorithmique/) | Algorithmique : exercices corrigés (pseudo-code et Python) (bientôt) |
+| [`algorithmique/`](algorithmique/) | [Algorithmique : exercices corrigés (pseudo-code et Python)](https://youtu.be/kM3urlDvIiw) |
