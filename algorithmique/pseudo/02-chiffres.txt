@@ -1,0 +1,14 @@
+Algorithme SommeEtInverse
+Variables
+    n, somme, inverse : entiers
+Début
+    Lire(n)
+    somme ← 0
+    inverse ← 0
+    TantQue n > 0 Faire
+        somme ← somme + n mod 10
+        inverse ← inverse × 10 + n mod 10
+        n ← n div 10
+    FinTantQue
+    Écrire(somme, inverse)
+Fin

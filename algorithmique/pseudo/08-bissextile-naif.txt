@@ -1,0 +1,5 @@
+Si annee mod 4 = 0 Alors
+    Écrire("bissextile")
+Sinon
+    Écrire("non bissextile")
+FinSi

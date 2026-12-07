@@ -1,0 +1,16 @@
+Algorithme Premier
+Variables
+    n, d : entiers
+    premier : booléen
+Début
+    Lire(n)
+    premier ← n ≥ 2
+    d ← 2
+    TantQue premier ET d × d ≤ n Faire
+        Si n mod d = 0 Alors
+            premier ← Faux
+        FinSi
+        d ← d + 1
+    FinTantQue
+    Écrire(premier)
+Fin

@@ -1,0 +1,9 @@
+Algorithme NomDeLAlgorithme
+Variables
+    n, i : entiers
+Début
+    Lire(n)
+    Pour i de 1 à n Faire
+        Écrire(i)
+    FinPour
+Fin

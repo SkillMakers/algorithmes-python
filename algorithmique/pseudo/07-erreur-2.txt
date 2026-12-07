@@ -1,0 +1,5 @@
+Pour i de 1 à n Faire
+    somme ← 0
+    somme ← somme + notes[i]
+FinPour
+moyenne ← somme / n

@@ -1,0 +1,53 @@
+test_range_exclut_la_borne_de_fin (test_algorithmique.TestCours.test_range_exclut_la_borne_de_fin)
+« Pour i de 1 a 5 » s'ecrit range(1, 5 + 1). ... ok
+test_echange_avec_temp (test_algorithmique.TestEx1Echange.test_echange_avec_temp)
+Avec la variable temporaire : 8 et 5, comme a, b = b, a. ... ok
+test_version_fausse_perd_a (test_algorithmique.TestEx1Echange.test_version_fausse_perd_a)
+a = 5, b = 8 : la version fausse donne 8 et 8. ... ok
+test_2026 (test_algorithmique.TestEx2Chiffres.test_2026)
+2026 : somme des chiffres 10, nombre inverse 6202 ; 1200 inverse donne 21. ... ok
+test_egal_au_calcul_par_chaine (test_algorithmique.TestEx2Chiffres.test_egal_au_calcul_par_chaine)
+Sur 500 entiers au hasard, meme resultat qu'en passant par les chaines. ... ok
+test_zero_et_negatif (test_algorithmique.TestEx2Chiffres.test_zero_et_negatif)
+0 donne 0 ; un negatif est refuse. ... ok
+test_1071_462 (test_algorithmique.TestEx3Pgcd.test_1071_462)
+pgcd(1071, 462) = 21 en 3 tours : restes 147, 21, 0. ... ok
+test_b_nul (test_algorithmique.TestEx3Pgcd.test_b_nul)
+b = 0 : la boucle ne tourne pas, le PGCD vaut a (comme math.gcd). ... ok
+test_egal_a_math_gcd (test_algorithmique.TestEx3Pgcd.test_egal_a_math_gcd)
+Sur 500 couples au hasard, le resultat est celui de math.gcd. ... ok
+test_negatif_ou_deux_zeros_refuses (test_algorithmique.TestEx3Pgcd.test_negatif_ou_deux_zeros_refuses)
+Un negatif, ou a = b = 0 : ValueError. ... ok
+test_ordre_des_arguments_indifferent (test_algorithmique.TestEx3Pgcd.test_ordre_des_arguments_indifferent)
+Si a < b, le premier tour les echange : pgcd(462, 1071) = 21 aussi. ... ok
+test_cas_limites (test_algorithmique.TestEx4Premier.test_cas_limites)
+0 et 1 ne sont pas premiers, 2 l'est, 91 = 7 x 13 ne l'est pas. ... ok
+test_deux_versions_d_accord (test_algorithmique.TestEx4Premier.test_deux_versions_d_accord)
+De 0 a 2 000, les deux versions donnent la meme reponse. ... ok
+test_nombre_de_divisions (test_algorithmique.TestEx4Premier.test_nombre_de_divisions)
+97 : 95 divisions contre 8 ; 1 000 003 : 1 000 001 contre 999. ... ok
+test_1 (test_algorithmique.TestEx5Syracuse.test_1)
+Partir de 1 : temps de vol 0. ... ok
+test_6_et_27 (test_algorithmique.TestEx5Syracuse.test_6_et_27)
+6 : 8 etapes, altitude 16 ; 27 : 111 etapes, altitude 9 232. ... ok
+test_triangle_et_pyramide (test_algorithmique.TestEx6BouclesImbriquees.test_triangle_et_pyramide)
+Hauteur 4 : 10 etoiles dans le triangle, 16 dans la pyramide. ... ok
+test_borne_de_range (test_algorithmique.TestEx7Erreurs.test_borne_de_range)
+Somme de 1 a 10 : 45 au lieu de 55. ... ok
+test_boucle_infinie (test_algorithmique.TestEx7Erreurs.test_boucle_infinie)
+Sans i = i + 1, la boucle ne s'arrete pas (le garde-fou l'arrete a 1 000 tours). ... ok
+test_moyenne_liste_vide (test_algorithmique.TestEx7Erreurs.test_moyenne_liste_vide)
+Une liste vide n'a pas de moyenne : ValueError. ... ok
+test_somme_dans_la_boucle (test_algorithmique.TestEx7Erreurs.test_somme_dans_la_boucle)
+[12, 8, 15, 9] : 2,25 au lieu de 11. ... ok
+test_egal_au_module_calendar (test_algorithmique.TestEx8Bissextile.test_egal_au_module_calendar)
+De 1583 a 3000, la regle complete donne la reponse de calendar.isleap. ... ok
+test_les_quatre_annees (test_algorithmique.TestEx8Bissextile.test_les_quatre_annees)
+2024 et 2000 bissextiles ; 1900 et 2100 non, alors qu'elles sont divisibles par 4. ... ok
+test_version_naive_fausse_trois_siecles_sur_quatre (test_algorithmique.TestEx8Bissextile.test_version_naive_fausse_trois_siecles_sur_quatre)
+De 1601 a 2400, la version naive se trompe sur 1700, 1800, 1900, 2100, 2200, 2300. ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.149s
+
+OK

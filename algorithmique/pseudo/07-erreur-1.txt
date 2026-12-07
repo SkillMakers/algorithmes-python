@@ -1,0 +1,7 @@
+i ← 1
+compte ← 0
+TantQue i ≤ n Faire
+    Si i mod 2 = 0 Alors
+        compte ← compte + 1
+    FinSi
+FinTantQue

@@ -1,0 +1,10 @@
+Algorithme Echange
+Variables
+    a, b, temp : entiers
+Début
+    Lire(a, b)
+    temp ← a
+    a ← b
+    b ← temp
+    Écrire(a, b)
+Fin

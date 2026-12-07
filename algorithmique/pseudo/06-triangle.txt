@@ -1,0 +1,12 @@
+Algorithme Triangle
+Variables
+    hauteur, i, j : entiers
+Début
+    Lire(hauteur)
+    Pour i de 1 à hauteur Faire
+        Pour j de 1 à i Faire
+            Écrire("*")
+        FinPour
+        AllerALaLigne()
+    FinPour
+Fin

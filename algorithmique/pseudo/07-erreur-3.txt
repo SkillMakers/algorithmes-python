@@ -1,0 +1,4 @@
+# Pour i de 1 à n Faire  somme ← somme + i
+somme = 0
+for i in range(1, n):
+    somme = somme + i

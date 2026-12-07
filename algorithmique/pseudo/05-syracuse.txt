@@ -1,0 +1,20 @@
+Algorithme Syracuse
+Variables
+    n, temps, altitude : entiers
+Début
+    Lire(n)
+    temps ← 0
+    altitude ← n
+    TantQue n ≠ 1 Faire
+        Si n mod 2 = 0 Alors
+            n ← n div 2
+        Sinon
+            n ← 3 × n + 1
+        FinSi
+        temps ← temps + 1
+        Si n > altitude Alors
+            altitude ← n
+        FinSi
+    FinTantQue
+    Écrire(temps, altitude)
+Fin
